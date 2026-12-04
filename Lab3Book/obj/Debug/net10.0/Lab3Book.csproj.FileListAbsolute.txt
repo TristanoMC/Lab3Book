@@ -1,0 +1,15 @@
+/workspaces/Lab3Book/Lab3Book/bin/Debug/net10.0/Lab3Book
+/workspaces/Lab3Book/Lab3Book/bin/Debug/net10.0/Lab3Book.deps.json
+/workspaces/Lab3Book/Lab3Book/bin/Debug/net10.0/Lab3Book.runtimeconfig.json
+/workspaces/Lab3Book/Lab3Book/bin/Debug/net10.0/Lab3Book.dll
+/workspaces/Lab3Book/Lab3Book/bin/Debug/net10.0/Lab3Book.pdb
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.AssemblyInfoInputs.cache
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.AssemblyInfo.cs
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.csproj.CoreCompileInputs.cache
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.sourcelink.json
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.dll
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/refint/Lab3Book.dll
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.pdb
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/Lab3Book.genruntimeconfig.cache
+/workspaces/Lab3Book/Lab3Book/obj/Debug/net10.0/ref/Lab3Book.dll
